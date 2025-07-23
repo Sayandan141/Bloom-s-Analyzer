@@ -8,7 +8,7 @@ import pickle
 from transformers import BertTokenizer, BertForSequenceClassification
 
 # === MongoDB Setup ===
-MONGO_URI= "mongodb+srv://bloomuser:GhEBnclfDQ4oXF4T@cluster0.qcs63.mongodb.net/retryWrites=true&w=majority&appName=Cluster0"
+MONGO_URI= "enter database url here"
 client = MongoClient(MONGO_URI)
 db = client["bloom_analysis_db"]
 history_collection = db["analysis_history"]
